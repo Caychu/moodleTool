@@ -1,0 +1,14 @@
+{
+  "name": "moodleTool",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "typescript": "^6.0.3"
+  },
+  "private": true
+}
